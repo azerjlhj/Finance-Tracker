@@ -149,7 +149,7 @@ BEGIN
     WHERE name = 'salary' AND type = 'income';
     RAISE EXCEPTION 'FAIL: Deletion of category reference was accepted';
 EXCEPTION
-    WHEN restrict_violation THEN
+    WHEN restrict_violation OR foreign_key_violation THEN
         RAISE NOTICE 'PASS: Deletion of category reference  was rejected';
 END;
 $$;

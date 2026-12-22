@@ -1,4 +1,5 @@
 from sqlalchemy.engine import URL, create_engine
+from sqlalchemy.orm import DeclarativeBase
 from app.config import (
     DB_USER,
     DB_PASSWORD,
@@ -17,3 +18,6 @@ DATABASE_URL = URL.create(
 )
 
 engine = create_engine(DATABASE_URL)
+
+class Base(DeclarativeBase):
+    pass

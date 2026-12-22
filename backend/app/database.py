@@ -18,13 +18,8 @@ DATABASE_URL = URL.create(
 
 engine = create_engine(DATABASE_URL)
 
-# The with statement ensures automatic resource cleanup,
-# even if an exception occurs.
 # with engine.connect() as connection:
 #     print("Successfully connected to PostgreSQL!")
-
-#     # Obtain a database connection and automatically release it
-#     # back to the connection pool when exiting the block.
 
 #     statement = text("SELECT 1")
 #     result = connection.execute(statement)

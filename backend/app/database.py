@@ -1,6 +1,7 @@
 from collections.abc import Generator
+
 from sqlalchemy.engine import URL, create_engine
-from sqlalchemy.orm import DeclarativeBase, sessionmaker, Session
+from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 from app.config import (
     DB_HOST,

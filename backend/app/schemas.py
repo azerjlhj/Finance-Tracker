@@ -37,6 +37,7 @@ TransactionDescription = Annotated[
     )
 ]
 
+
 # ==========================================
 # Category Schemas
 # ==========================================
@@ -95,3 +96,9 @@ class TransactionUpdate(BaseModel):
             if getattr(self, field) is None and field != "description":
                 raise ValueError(f"{field} cannot be null")
         return self
+
+# ==========================================
+# Others
+# ==========================================
+class ErrorResponse(BaseModel):
+    detail: str

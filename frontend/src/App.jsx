@@ -1,10 +1,11 @@
+import AppLayout from './layouts/AppLayout'
 import './App.css'
 
 function App() {
   return (
-    <main>
-      <h1>Finance Tracker</h1>
-    </main>
+    <AppLayout title="Dashboard">
+      <p>Welcome to Finance Tracker.</p>
+    </AppLayout>
   )
 }
 
